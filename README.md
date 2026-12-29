@@ -695,6 +695,8 @@ Here, the demo loads Vicuna as 8 bit by default to save some GPU memory usage. B
 
 [StackStorm](https://stackstorm.com) - StackStorm (aka _IFTTT for Ops_) is event-driven automation for auto-remediation, security responses, troubleshooting, deployments, and more. Includes rules engine, workflow, 160 integration packs with 6000+ actions and ChatOps.
 
+[Windmill](https://github.com/windmill-labs/windmill) - Turn scripts into scheduled jobs, HTTP endpoints and multi-step workflows. Review the [self-hosting guide](https://www.windmill.dev/docs/advanced/self_host) and [edition comparison](https://www.windmill.dev/pricing) when planning a team deployment.
+
 [µTask](https://github.com/ovh/utask) - Automation engine that models and executes business processes declared in yaml. 
 
 ### Configuration Management
